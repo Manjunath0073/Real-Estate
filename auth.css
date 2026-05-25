@@ -1,0 +1,437 @@
+:root{
+
+    --primary:#111111;
+    --secondary:#b68c5a;
+    --light:#f7f4ee;
+    --white:#ffffff;
+    --gray:#7b7b7b;
+    --border:#e8e1d8;
+
+}
+
+/* =========================================================
+   AUTH PAGES
+========================================================= */
+
+.auth-body{
+    margin:0;
+    padding:0;
+    font-family:'Inter',sans-serif;
+    background:#f7f4ee;
+    overflow-x:hidden;
+}
+
+
+/* =========================================================
+   AUTH SECTION
+========================================================= */
+
+.auth-section{
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+}
+
+
+/* =========================================================
+   LEFT SIDE
+========================================================= */
+
+.auth-left{
+    position:relative;
+    background:url('Assets/login-img.webp');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:80px;
+    overflow:hidden;
+}
+
+.auth-overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+    to top,
+    rgba(0,0,0,0.82),
+    rgba(0,0,0,0.35)
+    );
+}
+
+.auth-left-content{
+    position:relative;
+    z-index:2;
+    color:#ffffff;
+    max-width:540px;
+    animation:fadeUp 1s ease;
+}
+
+.auth-tag{
+    letter-spacing:3px;
+    text-transform:uppercase;
+    color:#d8bb93;
+    margin-bottom:20px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.auth-left-content h1{
+    font-size:72px;
+    line-height:1.05;
+    margin-bottom:24px;
+    font-family:'Playfair Display',serif;
+}
+
+.auth-left-content p{
+    color:#d8d8d8;
+    font-size:18px;
+    line-height:1.8;
+}
+
+
+/* =========================================================
+   RIGHT SIDE
+========================================================= */
+
+.auth-right{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:60px;
+}
+
+.auth-box{
+    width:100%;
+    max-width:520px;
+    background:#ffffff;
+    padding:60px;
+    border-radius:36px;
+    box-shadow:0 30px 80px rgba(0,0,0,0.08);
+    animation:fadeUp 1s ease;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.logo{
+    text-decoration:none;
+    font-size:30px;
+    font-weight:800;
+    letter-spacing:2px;
+    color:var(--primary);
+    display:flex;
+    align-items:center;
+    gap:6px;
+    transition:0.4s ease;
+}
+
+.logo span{
+    color:var(--secondary);
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+}
+
+.logo:hover{
+    transform:translateY(-2px);
+}
+
+.auth-box h2{
+    font-size:42px;
+    margin-bottom:12px;
+    font-family:'Playfair Display',serif;
+}
+
+.auth-subtitle{
+    color:#777777;
+    margin-bottom:40px;
+}
+
+
+/* =========================================================
+   ROLE BUTTONS
+========================================================= */
+
+.role-selection{
+    display:flex;
+    gap:14px;
+    margin-bottom:35px;
+}
+
+.role-btn{
+    flex:1;
+    padding:16px;
+    border-radius:999px;
+    border:none;
+    background:#f1ece5;
+    color:#111111;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.4s ease;
+}
+
+.role-btn:hover{
+    background:#e4d4be;
+}
+
+.active-role{
+    background:#111111;
+    color:#ffffff;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.auth-form{
+    display:flex;
+    flex-direction:column;
+    gap:24px;
+}
+
+.input-group{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.input-group label{
+    font-size:15px;
+    font-weight:600;
+    color:#111111;
+}
+
+.input-group input{
+    width:100%;
+    padding:18px 22px;
+    border-radius:18px;
+    border:1px solid #e5ddd2;
+    background:#faf8f5;
+    font-size:15px;
+    transition:0.3s ease;
+}
+
+.input-group input:focus{
+    outline:none;
+    border-color:#b68c5a;
+    background:#ffffff;
+    box-shadow:0 0 0 4px rgba(182,140,90,0.12);
+}
+
+
+/* =========================================================
+   PASSWORD STRENGTH
+========================================================= */
+
+.password-strength{
+    margin-top:-10px;
+}
+
+.strength-bar{
+    width:100%;
+    height:8px;
+    background:#ececec;
+    border-radius:999px;
+    overflow:hidden;
+    margin-bottom:10px;
+}
+
+.strength-fill{
+    height:100%;
+    width:0%;
+    background:#ff4d4d;
+    transition:0.4s ease;
+}
+
+.strength-text{
+    font-size:14px;
+    color:#666666;
+}
+
+
+/* =========================================================
+   TERMS
+========================================================= */
+
+.terms-box{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    margin-top:-5px;
+}
+
+.terms-box input{
+    margin-top:5px;
+}
+
+.terms-box p{
+    font-size:14px;
+    color:#666666;
+    line-height:1.6;
+}
+
+.terms-box a{
+    color:#b68c5a;
+    text-decoration:none;
+}
+
+
+/* =========================================================
+   REMEMBER BOX
+========================================================= */
+
+.remember-box{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:14px;
+}
+
+.remember-left{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.remember-box a{
+    color:#b68c5a;
+    text-decoration:none;
+}
+
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.auth-btn{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:999px;
+    background:#111111;
+    color:#ffffff;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.4s ease;
+    margin-top:10px;
+}
+
+.auth-btn:hover{
+    background:#b68c5a;
+    transform:translateY(-4px);
+}
+
+
+/* =========================================================
+   BOTTOM TEXT
+========================================================= */
+
+.bottom-text{
+    margin-top:30px;
+    text-align:center;
+    color:#777777;
+}
+
+.bottom-text a{
+    color:#b68c5a;
+    text-decoration:none;
+    font-weight:600;
+}
+
+
+/* =========================================================
+   ERROR MESSAGE
+========================================================= */
+
+.error-message{
+    color:#ff4d4d;
+    font-size:13px;
+    margin-top:6px;
+    display:none;
+}
+
+
+/* =========================================================
+   SUCCESS INPUT
+========================================================= */
+
+.success{
+    border-color:#2ecc71 !important;
+}
+
+.error{
+    border-color:#ff4d4d !important;
+}
+
+
+/* =========================================================
+   ANIMATION
+========================================================= */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(60px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media(max-width:992px){
+
+    .auth-section{
+        grid-template-columns:1fr;
+    }
+
+    .auth-left{
+        min-height:450px;
+        padding:50px;
+    }
+
+    .auth-left-content h1{
+        font-size:52px;
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .auth-right{
+        padding:30px 20px;
+    }
+
+    .auth-box{
+        padding:40px 24px;
+        border-radius:28px;
+    }
+
+    .auth-left{
+        padding:40px 24px;
+    }
+
+    .auth-left-content h1{
+        font-size:40px;
+    }
+
+    .auth-box h2{
+        font-size:34px;
+    }
+
+    .role-selection{
+        flex-direction:column;
+    }
+
+}
